@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f6" />
+  <meta name="description" content="A tiny universe, filled with little surprises, made just for you." />
+  <title>A Secret Made for You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <audio id="bgMusic" loop preload="none">
+    <source src="assets/music/love-song.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music" hidden>♫ <span>Music off</span></button>
+
+  <main>
+    <section class="screen active" id="welcomeScreen">
+      <div class="welcome-card glass-card">
+        <div class="eyebrow"><span class="tiny-heart">♡</span> A LITTLE MYSTERY <span class="tiny-heart">♡</span></div>
+        <div class="hero-heart" aria-hidden="true"><span>♥</span><i>✦</i><b>✧</b></div>
+        <p class="script-note">psst... someone made this for you</p>
+        <h1>Something<br><em>sweet</em> is waiting.</h1>
+        <p class="muted intro-copy">A tiny little world, with a few surprises hidden inside. Are you curious?</p>
+        <button class="primary-button" id="startButton">Open your surprise <span>♡</span></button>
+        <div class="tiny-note">made with a little bit of magic</div>
+      </div>
+    </section>
+
+    <section class="screen" id="galleryScreen">
+      <div class="section-heading">
+        <span class="eyebrow">CHAPTER 01 · THE PRETTIEST SURPRISE</span>
+        <h2>Well, hello<br><em>beautiful.</em></h2>
+        <p class="muted">Some moments deserve their own little gallery.</p>
+      </div>
+      <div class="photo-grid" id="photoGrid">
+        <article class="photo-card photo-large"><div class="photo-frame"><img src="assets/photos/photo-1.jpg" alt="A favorite memory" loading="lazy"><span class="photo-placeholder">♡<small>your lovely photo</small></span></div><p>my favorite kind of view</p></article>
+        <article class="photo-card photo-tilt"><div class="photo-frame"><img src="assets/photos/photo-2.jpg" alt="A sweet memory" loading="lazy"><span class="photo-placeholder">✿<small>a little sunshine</small></span></div><p>pretty little moment</p></article>
+        <article class="photo-card"><div class="photo-frame"><img src="assets/photos/photo-3.jpg" alt="A happy memory" loading="lazy"><span class="photo-placeholder">♡<small>one of a kind</small></span></div><p>this smile, always</p></article>
+        <article class="photo-card photo-tilt-left"><div class="photo-frame"><img src="assets/photos/photo-4.jpg" alt="A special memory" loading="lazy"><span class="photo-placeholder">✧<small>favorite memory</small></span></div><p>saving this forever</p></article>
+        <article class="photo-card"><div class="photo-frame"><img src="assets/photos/photo-5.jpg" alt="A lovely memory" loading="lazy"><span class="photo-placeholder">♡<small>just because</small></span></div><p>you make days brighter</p></article>
+      </div>
+      <p class="gallery-hint">tap a photo to see it closer ✨</p>
+      <button class="primary-button next-button" data-next="gameScreen">There's more <span>→</span></button>
+    </section>
+
+    <section class="screen" id="gameScreen">
+      <div class="section-heading">
+        <span class="eyebrow">CHAPTER 02 · A TINY GAME</span>
+        <h2>A very important<br><em>question.</em></h2>
+        <p class="muted">Choose carefully. The universe is watching. 👀</p>
+      </div>
+      <div class="quiz-card glass-card">
+        <div class="quiz-icon">💌</div>
+        <h3>What do you think you deserve today?</h3>
+        <div class="choice-list">
+          <button class="choice-button" data-reply="Correct answer! Sending you a thousand hugs. 🤗">A big hug</button>
+          <button class="choice-button" data-reply="Absolutely. Extra sprinkles and extra love for you! 🍓">Something sweet</button>
+          <button class="choice-button" data-reply="YES. You deserve every beautiful thing. 💗">All the love in the world</button>
+        </div>
+        <p class="quiz-reply" id="quizReply" aria-live="polite"></p>
+      </div>
+      <button class="primary-button next-button" data-next="letterScreen">One more little thing <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="letterScreen">
+      <div class="section-heading">
+        <span class="eyebrow">CHAPTER 03 · A LITTLE SECRET</span>
+        <h2>A letter,<br><em>just for you.</em></h2>
+        <p class="muted">There are a few words waiting inside.</p>
+      </div>
+      <button class="envelope-button" id="envelopeButton" aria-label="Open the love letter">
+        <span class="envelope-heart">♥</span><span class="envelope-label">open me</span>
+      </button>
+      <article class="letter-paper" id="letterPaper">
+        <div class="letter-decoration">♡ &nbsp; ✧ &nbsp; ♡</div>
+        <p class="letter-kicker">A LITTLE NOTE</p>
+        <h3>For someone<br>very special...</h3>
+        <p class="letter-body">If today feels a little ordinary, I hope this tiny surprise makes it brighter. You deserve gentle days, happy surprises, and all the reasons to smile. Thank you for being wonderfully, beautifully you.</p>
+        <p class="letter-sign">with lots of love, <span>someone ♡</span></p>
+      </article>
+      <button class="primary-button next-button final-next" data-next="revealScreen">The last surprise <span>✧</span></button>
+    </section>
+
+    <section class="screen" id="revealScreen">
+      <div class="reveal-burst" aria-hidden="true">♡ ✦ ♥ ✧ ♡ ✦</div>
+      <div class="reveal-card glass-card">
+        <span class="eyebrow">THE SECRET IS OUT</span>
+        <div class="final-heart">♥</div>
+        <p class="script-note">so... did you guess?</p>
+        <h2>It was me<br><em>all along.</em></h2>
+        <p class="muted reveal-copy">I made this little universe because you deserve to feel special. Every photo, every silly surprise, and every little detail was made with you in mind.</p>
+        <div class="signature" id="senderName">Someone who adores you ♡</div>
+        <button class="primary-button" id="replayButton">Visit our little world again ↻</button>
+        <p class="tiny-note">the end? maybe just the beginning. ♡</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="photo-modal" id="photoModal" aria-hidden="true"><button class="modal-close" id="modalClose" aria-label="Close photo">×</button><img id="modalImage" alt="Expanded memory"><p id="modalCaption"></p></div>
+  <div class="gift-widget" id="giftWidget"><button id="giftButton" aria-label="Open mystery gift">🎁</button><span>a tiny gift</span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
